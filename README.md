@@ -1,12 +1,12 @@
 <p align="center">
-  <a href="media/kairox-trailer-web.mp4"><img src="media/preview.webp" alt="Preview of the Kairox trailer: the TV and phone screens of nine party games" width="840"></a>
+  <a href="media/kairox-trailer-web.mp4?raw=true"><img src="media/preview.webp" alt="Preview of the Kairox trailer: the TV and phone screens of nine party games" width="840"></a>
 </p>
 
 <h1 align="center">Kairox</h1>
 
 <p align="center">
   <b>Party games where the TV is the table and every phone is a controller.</b><br>
-  <a href="media/kairox-trailer-web.mp4">▶ Watch the trailer (1:12, with sound)</a> · <a href="media/kairox-trailer.mp4?raw=true">Full quality (28 MB)</a>
+  <a href="media/kairox-trailer-web.mp4?raw=true">▶ Get the trailer (1:12, with sound, 9 MB)</a> · <a href="media/kairox-trailer.mp4?raw=true">Full quality (28 MB)</a>
 </p>
 
 Everyone scans one QR code, types a first name and plays. The host picks a game from their phone, the big screen
