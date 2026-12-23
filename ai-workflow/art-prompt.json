@@ -1,0 +1,22 @@
+{
+  "about": "Two real art jobs from Cosmic Loop. The style is added to every prompt; the second job uses the approved first picture as a reference.",
+  "style": "1970s colorful retro-futuristic 2D flat-shaded illustration inspired by mid-century World's Fair posters, vintage space-age cartoons, and UPA geometric design. Bold uniform dark-espresso (#1F1D26) ink outlines, crisp flat color fills with minimal warm-highlight cell shading, palette strictly limited to warm cream (#F7F1E1), tangerine (#E86A33), turquoise (#1E9B96), mustard gold (#E5A924), avocado green (#7BA63C), coral (#D94A56), cerulean (#2D7FB8), and plum (#8F4B7A). Few large shapes, lots of calm empty space, restrained and stylized. Clean readable silhouette at small icon size. NO neon, NO glow, NO dark cyberpunk, NO 3D plastic render, NO airbrush gradients, NO lens flare, NO text or letters.",
+  "jobs": [
+    {
+      "id": "alien_zibby",
+      "size": "square, 1024x1024",
+      "transparent": true,
+      "references": [],
+      "prompt": "Zibby, an over-caffeinated cheerful alien in tangerine: bare round tangerine head with twin coiled spring antennae growing straight out of the top of the head, big lively eyes, a huge cheeky grin, and a chunky mod collar on a simple 1970s striped top. Head-and-shoulders bust, front view, centered, 12% empty margin on every side so nothing is clipped. One character only. The alien breathes normally: NO helmet, NO visor, NO glass dome or bubble around the head, NO headphones or breathing gear, NO spacesuit. The face and head are fully bare to the open air."
+    },
+    {
+      "id": "alien_bloop",
+      "size": "square, 1024x1024",
+      "transparent": true,
+      "references": [
+        "alien_zibby.png"
+      ],
+      "prompt": "Bloop, a sweet bewildered alien in avocado green: wide domed jelly blob with a few round retro bubbles inside, oversized glossy eyes, tiny stubby floating mittens. Head-and-shoulders bust, front view, centered, 12% empty margin on every side so nothing is clipped. One character only. The alien breathes normally: NO helmet, NO visor, NO glass dome or bubble around the head, NO headphones or breathing gear, NO spacesuit. The face and head are fully bare to the open air. The reference picture is another character of the same cast: match its drawing style, line weight, framing and scale, but NOT its face, body or clothes. Outfit: a mustard top with one big simple cream daisy flower in the middle. No rainbow stripes on the clothes."
+    }
+  ]
+}

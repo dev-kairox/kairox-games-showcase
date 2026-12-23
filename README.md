@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://youtu.be/OQ8hkxEjK_g"><img src="media/preview.webp" alt="Preview of the Kairox trailer: the TV and phone screens of nine party games" width="840"></a>
+  <a href="https://youtu.be/OQ8hkxEjK_g"><img src="media/preview.webp" alt="Preview of the Kairox trailer: TV and phone screens from several party games" width="840"></a>
 </p>
 
 <h1 align="center">Kairox</h1>
@@ -12,7 +12,7 @@
 Everyone scans one QR code, types a first name and plays. The host picks a game from their phone, the big screen
 opens it, and every phone follows along by itself. Players need nothing but a browser.
 
-## The games
+## The games so far
 
 | | Game | Players | |
 | --- | --- | --- | --- |
@@ -25,6 +25,8 @@ opens it, and every phone follows along by itself. Players need nothing but a br
 | <img src="media/games/quick-think.webp" width="260" alt=""> | **Quick Think!** | 2-12 | One letter, eight categories. Matching answers score nothing. |
 | <img src="media/games/paper-moons.webp" width="260" alt=""> | **Paper Moons** | 3-8 | Give a clue for a dreamlike card. Not too clear, not too vague. |
 | <img src="media/games/cosmic-loop.webp" width="260" alt=""> | **Cosmic Loop** | 3-8 | Answer the prompt with the perfect GIF. |
+
+New games plug into the same hub, so this list keeps growing.
 
 ## How it works
 
@@ -40,7 +42,7 @@ flowchart LR
   W <--> G
 ```
 
-- **One hub, nine independent games.** The hub owns the QR code, tonight's lobby and the game history. Each game is its
+- **One hub, a growing library.** The hub owns the QR code, tonight's lobby and the game history. Each game is its
   own Node server, and a small connector loaded at startup adds sign-in, exits and result reporting without editing
   the game's files.
 - **The server is the referee.** Phones send intentions and the server validates them. Hidden roles, hands and votes
@@ -52,6 +54,11 @@ flowchart LR
 
 **Built with** TypeScript and JavaScript, React, Vite, Node.js, Express, Socket.IO, Colyseus, Three.js, PixiJS, GSAP,
 Electron, Capacitor and Vitest.
+
+## Built with AI
+
+I direct AI agents through a workflow I set up: shared rules, reusable skills, one art sample to approve before anything
+else is made, simulated games, then real playtests. **[See how it works](AI_WORKFLOW.md)**
 
 ## Source code
 
