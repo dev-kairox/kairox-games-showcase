@@ -1,7 +1,7 @@
 # Game plan skill (shortened)
 
 The instructions an agent follows when I ask for a new game. A plan is a design document, **not permission to code or
-make art**.
+make art**. Work starts only after I approve it.
 
 ## Every plan must
 

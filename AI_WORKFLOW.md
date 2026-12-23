@@ -1,27 +1,27 @@
 # How I use AI to build Kairox
 
-I direct the project and AI agents do much of the building. I choose the games, set the rules, approve the look
-and playtest. The agents plan, code, make art and run checks inside a workflow I set up.
+I direct the project and AI agents do much of the building. I choose the games, set the rules, approve each
+game plan and its look, and playtest. The agents plan, code, make art and run checks inside a workflow I set up.
 
 ```mermaid
-flowchart LR
-  I["Idea<br/>(me)"] --> P["Game plan<br/>(AI)"]
-  P --> S["One art sample<br/>(AI)"]
-  S --> A{"Approve?<br/>(me)"}
-  A -->|no, new direction| S
-  A -->|yes| B["Code and<br/>remaining art (AI)"]
-  B --> C["Simulated games<br/>and checks (AI)"]
-  C --> T["Game night<br/>playtest (me)"]
+flowchart TD
+  I["Idea (me)"] --> P["Game plan (AI)"]
+  P --> G{"Approve plan? (me)"}
+  G -->|changes| P
+  G -->|yes| S["One art sample (AI)"]
+  S --> A{"Approve look? (me)"}
+  A -->|new direction| S
+  A -->|yes| B["Code, art and simulated games (AI)"]
+  B --> T["Playtest (me)"]
   T -->|feedback| B
-  T -->|lesson learned| R["Shared rules"]
-  R --> P
+  T -->|lessons| R["Shared rules for every game"]
 ```
 
 ## Who does what
 
 | Me | AI |
 | --- | --- |
-| Pick the game ideas and the features | Turn an idea into a full plan: phases, scoring, timers, screens |
+| Pick the game ideas and features, then approve the game plan | Turn an idea into a full plan: phases, scoring, timers, screens |
 | Approve or reject the art style | Generate the art to match the approved sample |
 | Set the design rules | Write the code and follow those rules |
 | Playtest in person and give feedback | Fix, refactor, run simulations and update the docs |

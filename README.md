@@ -57,8 +57,8 @@ Electron, Capacitor and Vitest.
 
 ## Built with AI
 
-I direct AI agents through a workflow I set up: shared rules, reusable skills, one art sample to approve before anything
-else is made, simulated games, then real playtests. **[See how it works](AI_WORKFLOW.md)**
+I direct AI agents through a workflow I set up: shared rules, reusable skills, a game plan and one
+art sample that I approve first, simulated games, then real playtests. **[See how it works](AI_WORKFLOW.md)**
 
 ## Source code
 
