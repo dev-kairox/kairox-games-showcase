@@ -6,15 +6,15 @@ game plan and its look, and playtest. The agents plan, code, make art and run ch
 ```mermaid
 flowchart TD
   I["Idea (me)"] --> P["Game plan (AI)"]
-  P --> G{"Approve plan? (me)"}
+  P --> G(["I approve the plan"])
   G -->|changes| P
   G -->|yes| S["One art sample (AI)"]
-  S --> A{"Approve look? (me)"}
+  S --> A(["I approve the look"])
   A -->|new direction| S
-  A -->|yes| B["Code, art and simulated games (AI)"]
+  A -->|yes| B["Code, art, tests (AI)"]
   B --> T["Playtest (me)"]
   T -->|feedback| B
-  T -->|lessons| R["Shared rules for every game"]
+  T -->|lessons| R["Shared rules"]
 ```
 
 ## Who does what
